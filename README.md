@@ -1,4 +1,4 @@
-# Countdown-Timer
+#  ⏰Countdown-Timer
 A Python command-line countdown timer with pause/resume functionality and cross-platform alerts
 
 ## Features
